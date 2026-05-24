@@ -73,7 +73,3 @@ nexus-services/
 ├── docker-compose.yml
 └── README.md
 ```
-
-## Status
-
-🚧 Em desenvolvimento
